@@ -1,0 +1,195 @@
+{
+  "_instructions": "All 26 original MUFFLED MP3 tracks + 2 custom muffled OGG variants (Mountains & Desert pre-boss) are mapped below.",
+  "tracks": {
+    "01_intro_once_upon_a_time": {
+      "file": "overloom.mp3",
+      "title": "Overloom (Intro)",
+      "where": "Opening 8-slide storybook intro (drowned by static on slides 6-7)"
+    },
+    "02_main_menu": {
+      "file": "loombop.mp3",
+      "title": "Loombop (Title Screen)",
+      "where": "Main Menu screen"
+    },
+    "03_outskirts_gloomy": {
+      "file": "loom of the wild.mp3",
+      "title": "Loom of the Wild (Outskirts / Non-Region Areas)",
+      "where": "The Dark Path, Silent Viaduct, Ash Causeway, Crossroads & Quiet Overlook before full revival"
+    },
+    "04_village_gloomy": {
+      "file": "too sleepy for music.mp3",
+      "title": "Too Sleepy For Music (Ashbrook — Muffled)",
+      "where": "The Village before defeating its boss"
+    },
+    "05_village_dungeon": {
+      "file": "too sleepy for music.mp3",
+      "title": "Too Sleepy For Music (Ashbrook Dungeon — Muffled)",
+      "where": "Silent Chapel & Belfry approach before defeating the Village boss"
+    },
+    "06_boss_village": {
+      "file": "tick tock.mp3",
+      "title": "Tick Tock (Hollow Hearth & Broken Hearth Boss)",
+      "where": "Boss 1: THE HOLLOW HEARTH & Secret Boss: BROKEN HEARTH"
+    },
+    "07_sacrifice_ritual": {
+      "file": "Clarity.mp3",
+      "title": "Clarity (The Sacrifice & Color Bloom)",
+      "where": "Post-boss memory sacrifice & Color Bloom cutscene"
+    },
+    "08_village_restored": {
+      "file": "littler things.mp3",
+      "title": "Littler Things (Ashbrook — Restored)",
+      "where": "The Village after boss defeat"
+    },
+    "09_mines_gloomy": {
+      "file": "they know.mp3",
+      "title": "They Know (Deepvein Hollow — Muffled)",
+      "where": "The Mines before defeating its boss"
+    },
+    "10_mines_dungeon": {
+      "file": "they know.mp3",
+      "title": "They Know (Deepvein Depths — Muffled)",
+      "where": "Crystal Chasm, Sunken Foundry & Deep Lift before boss defeat"
+    },
+    "11_boss_mines": {
+      "file": "Look Forth.mp3",
+      "title": "Look Forth (Mines Boss)",
+      "where": "Boss 2: THE SUNKEN CHORUS"
+    },
+    "12_mines_restored": {
+      "file": "Levity.mp3",
+      "title": "Levity (Deepvein Hollow — Restored)",
+      "where": "The Mines after boss defeat"
+    },
+    "13_mountains_gloomy": {
+      "file": "the island man (muffled).ogg",
+      "title": "The Island Man — Slowed/Distorted (Frostspire — Muffled)",
+      "where": "The Mountains before defeating its boss (lower pitch, slower speed, distorted)"
+    },
+    "14_mountains_dungeon": {
+      "file": "the island man (muffled).ogg",
+      "title": "The Island Man — Slowed/Distorted (Frostspire Depths — Muffled)",
+      "where": "Mirror Lake, Bell Bridge & Summit Steps before boss defeat"
+    },
+    "15_boss_mountains": {
+      "file": "spiritless demeanor.mp3",
+      "title": "Spiritless Demeanor (Mountains Boss)",
+      "where": "Boss 3: THE SHIVERING PEAK"
+    },
+    "16_mountains_restored": {
+      "file": "the island man.mp3",
+      "title": "The Island Man (Frostspire — Restored)",
+      "where": "The Mountains after boss defeat (regular speed & pitch)"
+    },
+    "17_desert_gloomy": {
+      "file": "poshless (muffled).ogg",
+      "title": "Poshless — Slowed/Distorted (Glassdune — Muffled)",
+      "where": "The Desert before defeating its boss (lower solemn speed, pitch & distortion)"
+    },
+    "18_desert_dungeon": {
+      "file": "poshless (muffled).ogg",
+      "title": "Poshless — Slowed/Distorted (Glassdune Depths — Muffled)",
+      "where": "Buried Observatory & Whispering Canyon before boss defeat"
+    },
+    "19_boss_desert": {
+      "file": "Death from In front.mp3",
+      "title": "Death From In Front (Desert Boss)",
+      "where": "Boss 4: THE BLINDING MIRAGE"
+    },
+    "20_desert_restored": {
+      "file": "poshless.mp3",
+      "title": "Poshless (Glassdune — Restored)",
+      "where": "The Desert after boss defeat (regular speed & pitch)"
+    },
+    "21_memory_echo": {
+      "file": "past.mp3",
+      "title": "Past (Memory Echoes & Nostalgia)",
+      "where": "Playing while reading discovered Memory Echoes & Ellis's restored memories"
+    },
+    "22_scourer_ambush": {
+      "file": "loomrock.mp3",
+      "title": "Loomrock (Static Ambush)",
+      "where": "Overworld Static Manifestation ambush waves"
+    },
+    "23_secret_shrine": {
+      "file": "Clarity.mp3",
+      "title": "Clarity (Forgotten Alcove Secret Shrine)",
+      "where": "Hidden Quiet Overlook / Secret Weaver's Reliquary"
+    },
+    "24_the_beginning_walk": {
+      "file": "past.mp3",
+      "title": "Past (THE BEGINNING — Final Walk)",
+      "where": "Returning to Outskirts renamed THE BEGINNING as everyone cheers for colorless Loom"
+    },
+    "25_static_threshold": {
+      "file": "the sheer luxuries.mp3",
+      "title": "The Sheer Luxuries (The Static Buildup)",
+      "where": "Pre-final-boss sanctum bridge & THE STATIC opening monologue"
+    },
+    "26_final_boss_phase1": {
+      "file": "A Sweet Calamity.mp3",
+      "title": "A Sweet Calamity (THE STATIC — Final Boss)",
+      "where": "Final Boss confrontation against THE STATIC (until GIVE UP appears)"
+    },
+    "27_final_boss_phase2": {
+      "file": "Mourning Bliss.mp3",
+      "title": "Mourning Bliss (THE STATIC — GIVE UP)",
+      "where": "Plays ONLY when GIVE fractures into GIVE UP"
+    },
+    "28_give_up_monologue": {
+      "file": "Mourning Bliss.mp3",
+      "title": "Mourning Bliss (Final Monologue Continuation)",
+      "where": "Flows uninterrupted from GIVE UP straight through 'You have nothing to give... But at what cost?'"
+    },
+    "29_game_over": {
+      "file": "past.mp3",
+      "title": "Past (Game Over)",
+      "where": "Played on defeat / retry screen"
+    },
+    "30_intro_reprise": {
+      "file": "overloom.mp3",
+      "title": "Overloom (Uninterrupted Ending Reprise)",
+      "where": "Uninterrupted final replay of the 8 intro slides before 3s black screen & force quit"
+    },
+    "31_boss_intro_village": {
+      "file": "Clarity.mp3",
+      "title": "Clarity (Hollow Hearth & Broken Hearth Buildup)",
+      "where": "Pre-boss opening monologue before THE HOLLOW HEARTH & BROKEN HEARTH"
+    },
+    "32_boss_intro_mines": {
+      "file": "overdramatic lights.mp3",
+      "title": "Overdramatic Lights (Mines Boss Opening)",
+      "where": "Pre-boss opening monologue before THE SUNKEN CHORUS"
+    },
+    "33_boss_intro_mountains": {
+      "file": "its time.mp3",
+      "title": "It's Time (Mountains Boss Opening)",
+      "where": "Pre-boss opening monologue before THE SHIVERING PEAK"
+    },
+    "34_boss_intro_desert": {
+      "file": "He has arrived.mp3",
+      "title": "He Has Arrived (Desert Boss Opening)",
+      "where": "Pre-boss opening monologue before THE BLINDING MIRAGE"
+    },
+    "35_cutscene_sarcasm": {
+      "file": "explaining sarcasm.mp3",
+      "title": "Explaining Sarcasm (Milo's Theme)",
+      "where": "Talking with deadpan sarcastic NPC Milo (restored Ashbrook & Crossroads)"
+    },
+    "36_cutscene_heya": {
+      "file": "heya.mp3",
+      "title": "Heya (Patch's Theme)",
+      "where": "Talking with weirdly cheerful stray Patch (Outskirts Crossroads & restored Ashbrook)"
+    },
+    "37_cutscene_swing": {
+      "file": "Swing.mp3",
+      "title": "Swing (Pip's Theme)",
+      "where": "Talking to joyfully innocent restored Pip in Ashbrook (if Mara survived)"
+    },
+    "38_cutscene_oh_god": {
+      "file": "oh god.mp3",
+      "title": "Oh God (Otis's Overdramatic Encounter)",
+      "where": "Talking to wildly overdramatic apprentice Otis in Deepvein Hollow"
+    }
+  }
+}

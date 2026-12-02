@@ -1,0 +1,77 @@
+{
+  "room_id": "vil_06_belfry",
+  "spawn_x": 302,
+  "spawn_y": 155,
+  "checkpoint_room": "vil_06_belfry",
+  "checkpoint_x": 302,
+  "checkpoint_y": 155,
+  "hp": 100,
+  "stamina": 100.0,
+  "weapon": "rusty_dagger",
+  "weapons_owned": [
+    "rusty_dagger"
+  ],
+  "inventory": [
+    "warm_cider",
+    null,
+    null,
+    null,
+    null
+  ],
+  "cleared_regions": [],
+  "boss_attempts": {
+    "village": 2
+  },
+  "memories_found": [
+    "mem_01_kite",
+    "mem_09_pantry"
+  ],
+  "killed_npcs": [
+    "npc_viaduct_carrier",
+    "lp_causeway",
+    "lp_crossroads",
+    "npc_crossroads_watcher",
+    "vil_milo",
+    "milo",
+    "vil_pip",
+    "pip",
+    "npc_vil_carrier",
+    "lp_vil_lane",
+    "lp_vil_alley"
+  ],
+  "flags": {
+    "first_lamppost_crunched": true,
+    "chest_secret_petal": true,
+    "chest_vil_alley_cider": true,
+    "chest_mill_roll": true,
+    "chest_vil_cider": true,
+    "puzzle_vil_chimes": true,
+    "chest_vil_roll": true,
+    "chest_vil_stairs_cider": true
+  },
+  "defeated_ambushes": [
+    "ambush_vil_chapel"
+  ],
+  "playtime_sec": 668.7720000002952,
+  "deaths": 3,
+  "scourers_cleared": 14,
+  "master_volume": 0.85,
+  "music_volume": 0.8,
+  "sfx_volume": 0.9,
+  "ending_reached": false,
+  "npc_kills": 5,
+  "killed_npc_pos": {
+    "vil_milo": [
+      523,
+      520
+    ],
+    "vil_pip": [
+      781,
+      64
+    ],
+    "npc_vil_carrier": [
+      31,
+      237
+    ]
+  }
+}
